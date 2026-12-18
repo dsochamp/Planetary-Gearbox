@@ -1,0 +1,14 @@
+Part Name,STL Filename,Quantity,Weight (g),Total Mass (g),Print Mass at 10% Infill (g),Print Mass at 25% Infill (g),Notes
+Sun,Planetary Gearbox - Sun.stl,1,182.64,182.64,69.80,88.60,Sun/Center Body
+Earth,Planetary Gearbox - Earth.stl,1,14.09,14.09,10.35,10.98,Planet/Core Component
+Moon,Planetary Gearbox - Moon.stl,1,1.27,1.27,1.27,1.27,Moon Component
+Gear 1,Planetary Gearbox - Gear 1.stl,1,30.37,30.37,30.37,30.37,Gear Component
+Gear 2,Planetary Gearbox - Gear 2.stl,1,10.67,10.67,10.36,10.41,Shaft/Pinion Component
+Gear 3,Planetary Gearbox - Gear 3.stl,1,12.75,12.75,9.87,10.35,Gear Component
+Gear 4,Planetary Gearbox - Gear 4.stl,1,257.13,257.13,137.47,157.42,Ring/Outer Gear Component
+Gear 5,Planetary Gearbox - Gear 5.stl,1,120.75,120.75,49.93,61.73,Carrier/Housing Gear Component
+Main Stand 1,Planetary Gearbox - Main Stand 1.stl,1,1823.44,1823.44,539.98,753.89,Stand Component
+Main Stand 2,Planetary Gearbox - Main Stand 2.stl,1,1764.54,1764.54,534.30,739.34,Stand Component
+Main Stand 3,Planetary Gearbox - Main Stand 3.stl,1,1895.71,1895.71,543.39,768.78,Stand Component
+Main Stand 4,Planetary Gearbox - Main Stand 4.stl,1,1829.77,1829.77,535.62,751.31,Stand Component
+TOTAL,12 STL files,12,7943.14,7943.14,2472.70,3384.44,Bambu Lab PLA Basic (1.24 g/cm3); infill est. uses 1.6 mm shell (4 walls @ 0.4 mm nozzle)
