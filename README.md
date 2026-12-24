@@ -6,7 +6,7 @@ I wanted to get into creating functional 3D printable parts using my CAD skills 
 
 ## Tech-Stack
 
-This was a fairly simple project including Onshape for the 3D modelling and Git to push changes through the terminal to the repository. You can also have a look at my project's page on Printables here: [https://www.printables.com/model/1858644-planetary-gearbox](https://www.printables.com/model/1858644-planetary-gearbox)
+This was a fairly simple project including Onshape for the 3D modelling and Git to push changes through the terminal to the repository. You can also have a look at my project's page on Printables here: [https://www.printables.com/model/1858644-planetary-gearbox](https://www.printables.com/model/1858644-planetary-gearbox). Here is the Onshape URL: [https://cad.onshape.com/documents/18b3635a051b68893aa85d40/w/f095eb061137fdc0807f59a0/e/dd9095a50d509be9473bef74](https://cad.onshape.com/documents/18b3635a051b68893aa85d40/w/f095eb061137fdc0807f59a0/e/dd9095a50d509be9473bef74).
 
 ## Construction
 
